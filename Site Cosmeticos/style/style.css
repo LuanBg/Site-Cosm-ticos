@@ -1,0 +1,461 @@
+/* Importação de fontes do Google Fonts: Figtree e Roboto */
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Roboto:ital,wght@0,300;0,400;0,500;0,700;0,900;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+/* Reset global: remove margens, paddings e define o modelo de caixa para todos os elementos */
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: 'Figtree';
+}
+
+/* Configurações básicas da tag HTML */
+html{
+    font-size: 100%;
+    color: #000;
+}
+
+/* Estilização geral de parágrafos dentro do HTML */
+html p{
+    font-size: 1.2rem;
+    margin-top: 2rem;
+    line-height: 1.3;
+}
+
+/* Estilização de títulos h2 gerais */
+html h2{
+    font-size: 2rem;
+}
+
+/* Estilo padrão para links dentro de elementos com a classe .button */
+.button a{
+    padding: .5rem 1rem;
+    background: yellowgreen;
+    border-radius: .5rem;
+}
+
+/* Efeito de hover (passar o mouse) nos botões */
+.button a:hover{
+    background: yellow;
+    color: black;
+    transition: .5s;
+}
+
+/* Início da Barra de Navegação (Navbar) */
+.navbar{
+    background: #88e288;
+    position: fixed; /* Fixa no topo da página */
+    padding: 1rem 5rem;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000; /* Garante que fique acima de outros elementos */
+}
+
+/* Alinhamento do conteúdo interno da navbar */
+.navbar-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Container dos links da navegação */
+.navbar-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+/* Estilização do Logo */
+.logo a {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bolder;
+}
+
+/* Links da navbar */
+.navbar-content a{
+    color: white;
+    font-size: 1rem;
+}
+
+/* Estilos para o menu secundário/responsivo (Topnav) */
+.topnav {
+    overflow: hidden;
+    position: absolute;
+    right: 0;
+    left: 0;
+}
+
+/* Menu que inicia escondido (geralmente usado em mobile) */
+.topnav #nav2{
+    display: none;
+    background: #1b1b1b9a;
+    text-align: center;
+}
+
+.topnav a {
+    color: white;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+    display: block;
+    text-align: center;
+}
+
+/* Ícone do menu hambúrguer */
+.topnav a.icon {
+    background: black;
+    display: block;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.topnav a:hover {
+    background-color: #ddd;
+    color: black;
+}
+
+/* Esconde o botão burger por padrão no desktop */
+.burger{
+    display: none;
+}
+/* Fim da Barra de Navegação */
+
+/* Seção Home (Início) */
+#home{
+    padding: 8rem 6rem 2rem 7rem;
+}
+
+.home-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.home-content h1{
+    font-weight: bolder;
+    font-size: 3rem;
+}
+
+.home-content p{
+    font-size: 1.2rem;
+    margin-top: .5rem;
+}
+
+/* Imagem da seção home */
+.home-image img{
+    width: 20rem;
+    border-radius: 1rem;
+}
+
+/* Botão específico da home */
+.home-content .button{
+    margin-top: 3rem;
+    font-size: 1.5rem;
+}
+
+.home-content .button a{
+    color: white;
+    padding: .5rem 2rem;
+}
+
+.home-content .button a:hover{
+    color: black;
+}
+/* Fim da Home */
+
+/* Seção Sobre (About) */
+#about{
+    padding: 7rem 8rem 2rem 8rem;
+}
+
+.about-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+}
+
+.about-image img{
+    width: 20rem;
+    border-radius: 1rem;
+}
+
+.about-content .button{
+    margin-top: 2rem;
+}
+
+.about-content a{
+    color: white;
+    font-size: 1.2rem;
+}
+
+.about-content a:hover{
+    color: black;
+}
+
+/* Seção de Produtos */
+#product{
+    padding: 7rem 8rem 2rem 8rem;
+}
+
+.product-container{
+    text-align: center;
+}
+
+/* Layout de colunas para os produtos */
+.column{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 3rem;
+}
+
+.column a{
+    padding: 1rem;
+}
+
+/* Efeito de aumento e cor nos produtos ao passar o mouse */
+.column a:hover{
+    background: yellowgreen;
+    transition: .5s;
+    border-radius: 1rem;
+    transform: scale(1.1);
+}
+
+.column img{
+    width: 15rem;
+    border-radius: 1rem;
+}
+
+.column p{
+    color: #444;
+    font-size: 1rem;
+}
+/* Fim de Produtos */
+
+/* Seção de Contato */
+#contact{
+    padding: 7rem 8rem 2rem 8rem;
+    background: #eeeeee;
+}
+
+.contact-container{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    row-gap: 1rem;
+}
+
+.contact-container h2{
+    text-align: center;
+}
+
+.form-box{
+    margin-top: 3rem;
+}
+
+/* Estilização dos campos de input e textarea */
+input{
+    width: 100%;
+    border: 1px solid #444;
+    margin-top: 1rem;
+    font-size: 1.2rem;
+    padding: 1rem;
+}
+
+textarea{
+    width: 100%;
+    border: 1px solid #444;
+    margin-top: 1rem;
+    font-size: 1.2rem;
+    padding: 1rem;
+}
+
+.form-box .button{
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+.form-box .button a{
+    color: white;
+    padding: .5rem 2rem;
+}
+
+.form-box .button a:hover{
+    color: black;
+}
+/* Fim de Contato */
+
+/* Seção de Blog */
+#blog{
+    padding: 7rem 10rem 2rem 10rem;
+}
+
+.blog-container h2{
+    text-align: center;
+}
+
+.blog-content{
+    display: grid;
+    justify-content: center;
+    row-gap: 2rem;
+}
+
+/* Cards ou blocos de conteúdo do blog */
+.box-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.box-content img{
+    width: 20rem;
+    border-radius: 1rem;
+}
+
+.box-content h3{
+    font-size: 1.5rem;
+}
+
+.box-content .button{
+    margin-top: 2rem;
+}
+
+.box-content .button a{
+    font-size: 1.2rem;
+    color: white;
+}
+
+.box-content .button a:hover{
+    color: black;
+}
+/* Fim de Blog */
+
+/* Rodapé (Footer) */
+.footer{
+    background: #88e288;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin-top: 5rem;
+}
+
+.footer p{
+    text-align: center;
+    font-size: 1rem;
+    color: black;
+    padding: 1rem;
+}
+/* Fim de Rodapé */
+
+/* Consultas de Mídia (Responsividade) */
+
+/* Telas menores que 920px: ajuste de fonte */
+@media (max-width:920px){
+    html{
+        font-size: 85.5%;
+    }
+}
+
+/* Telas menores que 780px: ajustes de padding e fonte */
+@media (max-width:780px){
+    html{
+        font-size: 75.5%;
+    }
+
+    #home, #about, #product, #contact, #blog{
+        padding: 8rem 3rem 2rem 3rem;
+    }
+}
+
+/* Telas menores que 650px: ajuste de fonte */
+@media (max-width:650px){
+    html{
+        font-size: 65.5%;
+    }
+}
+
+/* Telas menores que 570px (Mobile): Mudanças drásticas de layout */
+@media (max-width:570px){
+    html{
+        font-size: 60.5%;
+    }
+
+    .navbar{
+        padding: 0;
+    }
+
+    .navbar-container{
+        padding: 1.5rem 2rem;
+    }
+
+    /* Esconde o menu de desktop e prepara o mobile */
+    .navbar-content{
+        display: none;
+    }
+
+    .topnav {
+        top: 6rem;
+        right: 0;
+        left: 0;
+    }
+    
+    /* Mostra o ícone burger */
+    .burger{
+        display: initial;
+        background: transparent;
+    }
+    .burger a{
+        color: #000;
+        font-size: 1.2rem;
+        z-index: 1000;
+    }
+
+    /* Adiciona imagem de fundo na seção home para mobile */
+    #home{
+        background-image: linear-gradient(rgba(0, 0, 0, 0.486), rgba(0, 0, 0, 0.568)), url(img/Default_beauty_cosmetic_product_design_bottle_packaging_withou_1\ \(1\).jpg);
+        background-size: cover;
+        background-position: center;
+    }
+
+    .home-content h1{
+        color: white;
+    }
+
+    .home-content p{
+        color: white;
+        padding: .5rem 3rem;
+    }
+
+    .home-container{
+        margin-top: 8rem;
+        text-align: center;
+        height: 60vh;
+    }
+
+    /* Esconde a imagem original da home para priorizar o background */
+    .home-container img{
+        display: none;
+    }
+
+    /* Permite que os itens quebrem linha (fiquem um embaixo do outro) */
+    .home-container, .about-container, .column, .box-content{
+        flex-wrap: wrap;
+    }
+
+    .column p{
+        padding: 0 2rem;
+    }
+
+}

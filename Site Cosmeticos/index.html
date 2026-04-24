@@ -1,0 +1,340 @@
+<!--
+Equipe:
+Luan das Dores Borges
+Gustavo Hantke
+Paulo Menezes
+-->
+
+<!-- Define que o documento é HTML5 -->
+<!DOCTYPE html>
+
+<!-- Início do HTML e idioma da página -->
+<html lang="pt-BR">
+
+<head>
+    <!-- Define a codificação de caracteres -->
+    <meta charset="UTF-8">
+
+    <!-- Faz o site se adaptar a celulares e telas menores -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título que aparece na aba do navegador -->
+    <title>Cosméticos GlowBeauty</title>
+
+    <!-- Importa o arquivo CSS personalizado -->
+    <link rel="stylesheet" href="style/style.css">
+
+    <!-- Importa biblioteca de ícones (Feather Icons) -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+</head>
+
+<body>
+
+    <!-- Início da navbar -->
+    <div class="navbar">
+
+        <!-- Container principal da navbar -->
+        <div class="navbar-container">
+
+            <!-- Logo do site -->
+            <div class="logo">
+                <!-- Link da logo -->
+                <a href="#">GLOWBEAUTY</a>
+            </div>
+
+            <!-- Menu principal -->
+            <div class="navbar-content">
+
+                <!-- Links de navegação -->
+                <a href="#home">INÍCIO</a>
+                <a href="#about">SOBRE</a>
+                <a href="#product">PRODUTOS</a>
+                <a href="#contact">CONTATO</a>
+                <a href="#blog">BLOG</a>
+
+                <!-- Botão de login -->
+                <div class="button">
+                    <a href="#">ENTRAR</a>
+                </div>
+
+            </div>
+
+            <!-- Menu alternativo (usado no mobile) -->
+            <div class="topnav">
+                <div id="nav2">
+
+                    <!-- Mesmos links para versão mobile -->
+                    <a href="#home">INÍCIO</a>
+                    <a href="#about">SOBRE</a>
+                    <a href="#product">PRODUTOS</a>
+                    <a href="#contact">CONTATO</a>
+                    <a href="#blog">BLOG</a>
+                    <a href="#">ENTRAR</a>
+
+                </div>
+            </div>
+
+            <!-- Ícone do menu hamburguer -->
+            <div class="burger">
+                <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+
+                    <!-- Ícone de menu -->
+                    <i data-feather="menu"></i>
+
+                </a>
+            </div>
+
+        </div>
+    </div>
+    <!-- Fim da navbar -->
+
+
+    <!-- Início seção home -->
+    <div id="home">
+
+        <!-- Container da home -->
+        <div class="home-container">
+
+            <!-- Conteúdo da home -->
+            <div class="home-content">
+
+                <!-- Título principal -->
+                <h1>Realize seu sonho de beleza com Glow<span>Beauty</span></h1>
+
+                <!-- Texto abaixo do título -->
+                <p>Beleza e elegância com produtos de alta qualidade</p>
+
+                <!-- Botão de ação -->
+                <div class="button">
+                    <a href="#">PEDIR</a>
+                </div>
+
+            </div>
+
+            <!-- Imagem da home -->
+            <div class="home-image">
+                <img src="imagens/Default_beauty_cosmetic_product_design_bottle_packaging_withou_1 (1).jpg">
+            </div>
+
+        </div>
+    </div>
+    <!-- Fim da home -->
+
+
+    <!-- Início seção about -->
+    <div id="about">
+
+        <!-- Container about -->
+        <div class="about-container">
+
+            <!-- Imagem about -->
+            <div class="about-image">
+                <img src="imagens/Default_beauty_cosmetic_product_design_bottle_packaging_withou_1.jpg">
+            </div>
+
+            <!-- Conteúdo about -->
+            <div class="about-content">
+
+                <!-- Título -->
+                <h2>SOBRE NÓS</h2>
+
+                <!-- Texto descritivo -->
+                <p>Nossos cosméticos realçam sua beleza com fórmulas inovadoras e ingredientes de alta qualidade.</p>
+
+                <!-- Botão -->
+                <div class="button">
+                    <a href="#">SAIBA MAIS</a>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <!-- Fim about -->
+
+
+    <!-- Início seção produtos -->
+    <div id="product">
+
+        <!-- Container produtos -->
+        <div class="product-container">
+
+            <!-- Título -->
+            <h2>PRODUTOS</h2>
+
+            <!-- Coluna com produtos -->
+            <div class="column">
+
+                <!-- Produto 1 -->
+                <a href="#">
+                    <img src="imagens/Default_beauty_cosmetic_product_design_bottle_packaging_withou_2.jpg">
+                    <p>Fórmula leve e hidratante para uma pele radiante.</p>
+                </a>
+
+                <!-- Produto 2 -->
+                <a href="#">
+                    <img src="imagens/Default_beauty_cosmetic_product_design_bottle_packaging_withou_3.jpg">
+                    <p>Textura suave e acabamento natural para todos os tons.</p>
+                </a>
+
+                <!-- Produto 3 -->
+                <a href="#">
+                    <img src="imagens/Default_beauty_cosmetic_product_design_organic_packaging_witho_0.jpg">
+                    <p>Ingredientes naturais para cuidar da sua beleza diariamente.</p>
+                </a>
+
+            </div>
+        </div>
+    </div>
+    <!-- Fim produtos -->
+
+
+    <!-- Início contato -->
+    <div id="contact">
+
+        <!-- Container contato -->
+        <div class="contact-container">
+
+            <!-- Título -->
+            <h2>CONTATO</h2>
+
+            <!-- Caixa do formulário -->
+            <div class="form-box">
+
+                <!-- Campo nome -->
+                <input type="text" placeholder="Nome">
+
+                <!-- Campo email -->
+                <input type="email" placeholder="Email">
+
+                <!-- Campo mensagem -->
+                <textarea name="message" rows="5" placeholder="Mensagem"></textarea>
+
+                <!-- Botão enviar -->
+                <div class="button">
+                    <a href="#">ENVIAR</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- Fim contato -->
+
+
+    <!-- Início blog -->
+    <div id="blog">
+
+        <!-- Container blog -->
+        <div class="blog-container">
+
+            <!-- Título -->
+            <h2>BLOG</h2>
+
+            <!-- Conteúdo blog -->
+            <div class="blog-content">
+
+                <!-- Post 1 -->
+                <div class="box-content">
+
+                    <!-- Imagem -->
+                    <img src="imagens/Default_beauty_cosmetic_product_design_organic_packaging_witho_1.jpg">
+
+                    <!-- Detalhes -->
+                    <div class="detail">
+
+                        <h3>Cuidado diário para uma pele radiante.</h3>
+
+                        <p>Aprenda a criar uma rotina de beleza simples e eficiente.</p>
+
+                        <!-- Botão -->
+                        <div class="button">
+                            <a href="#">VER MAIS</a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Os próximos posts seguem a mesma estrutura -->
+                <!-- Post 2 -->
+                <div class="box-content">
+                    <img src="imagens/Default_beauty_cosmetic_product_design_organic_packaging_witho_2.jpg">
+
+                    <div class="detail">
+                        <h3>Melhores produtos para realçar sua autoestima.</h3>
+
+                        <p>Dicas especiais para escolher o cosmético perfeito para você.</p>
+
+                        <div class="button">
+                            <a href="#">VER MAIS</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Post 3 -->
+                <div class="box-content">
+                    <img src="imagens/Default_beauty_cosmetic_product_design_packaging_without_brand_0.jpg">
+
+                    <div class="detail">
+                        <h3>Inspirações de beleza para sua rotina.</h3>
+
+                        <p>Conteúdos exclusivos sobre tendências e cuidados pessoais.</p>
+
+                        <div class="button">
+                            <a href="#">VER MAIS</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- Fim blog -->
+
+
+    <!-- Início footer -->
+    <div class="footer">
+
+        <!-- Container footer -->
+        <div class="footer-container">
+
+            <!-- Texto rodapé -->
+            <p>Por GlowBeauty | 2024</p>
+
+        </div>
+    </div>
+    <!-- Fim footer -->
+
+
+    <!-- Ativa os ícones Feather -->
+    <script>
+        feather.replace();
+    </script>
+
+    <!-- Script do menu mobile -->
+    <script>
+
+        // Função que abre e fecha o menu hamburguer
+        function myFunction() {
+
+          // Pega o elemento do menu mobile
+          var x = document.getElementById("nav2");
+
+          // Verifica se está visível
+          if (x.style.display === "block") {
+
+            // Se estiver aberto, fecha
+            x.style.display = "none";
+
+          } else {
+
+            // Se estiver fechado, abre
+            x.style.display = "block";
+
+          }
+        }
+
+    </script>
+
+</body>
+</html>
